@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ADM provides a remote MCP (Managed Customer Platform) for Google Ads accounts, enabling reading of campaigns and drafting of Search campaigns via a bearer token authentication. The service is accessed through the app.adm.cc domain and documentation is referenced at adm.cc/docs/google-ads-skill. Currently the API endpoints are limited to POST-only access and no public OpenAPI specification is available.
+ADM, developed by Lisp Limited of Hong Kong, is an AI Google Ads optimizer that finds wasted spend in keywords, search terms, ad copy and bids and applies fixes the advertiser approves. For developers it publishes a remote MCP server (registered in the official MCP Registry as cc.adm/google-ads) that gives Claude Code, Codex, Cursor and Windsurf access to Google Ads reports, search term analysis and AI Search campaign drafts, authenticated with an ADM API key. No public OpenAPI is published.
 
 **Areas:** Company · Advertising · Marketing · Google Ads · MCP
 
@@ -72,15 +72,26 @@ ADM provides a remote MCP (Managed Customer Platform) for Google Ads accounts, e
 
 Everything profiled for ADM is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/adm-cc/](https://apis.io/providers/adm-cc/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [ADM Google Ads MCP Server](https://apis.io/apis/adm-cc/adm-google-ads-mcp/) — Remote streamable-HTTP MCP server from ADM (Lisp Limited) that lets AI coding tools such as Claude Code, Codex, Cursor and Windsurf pull Google Ads reports,…
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [ADM Authentication](https://apis.io/security/adm-cc/adm-cc-authentication/)
 - [ADM Domain Security](https://apis.io/security/adm-cc/adm-cc-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ADM Plans Pricing](https://apis.io/plans/adm-cc/adm-cc-plans-pricing/)
 
 ## Where to find this API
 
@@ -88,32 +99,34 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://adm.cc)
 - [Documentation](https://adm.cc/docs/google-ads-skill)
+- [Getting started](https://adm.cc/blog/google-ads-campaign-setup)
 - [Pricing](https://adm.cc/pricing)
+- [Sign up](https://adm.cc/identity/account/register)
 - [Blog](https://adm.cc/blog)
 - [Terms of service](https://adm.cc/terms)
 - [Privacy policy](https://adm.cc/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 16.3** — emerging · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 15.6** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.3 |
+| Discoverability | 44.6 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 51.1 |
+| Access clarity | 44.7 |
 
-**Agent readiness 8.5** — agent-aware
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | verified |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -131,12 +144,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/adm-cc/](https://apis.io/providers/adm-cc/).
 
